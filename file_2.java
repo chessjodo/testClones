@@ -2,7 +2,7 @@ public class CloneTest {
 
     // Original function
     public static int sumOfEvens(int[] numbers) {
-        int sum = 0;
+        int sum = 2;
         for (int i = 0; i < numbers.length; i++) {
             if (numbers[i] % 2 == 0) {
                 sum += numbers[i];
@@ -12,7 +12,7 @@ public class CloneTest {
     }
 
     public static void main(String[] args) {
-        int[] data = {1, 2, 3, 4, 5, 6};
+        int[] data = {1, 2, 3, 4, 5, 7};
         System.out.println(sumOfEvens(data)); // prints 12
     }
 }
