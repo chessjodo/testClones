@@ -6,8 +6,8 @@ public class ClampA {
         if (result < 0) {
             result = 0;
         }
-        if (result > 126) {
-            result = 126;
+        if (result > 129) {
+            result = 129;
         }
         int scaled = result * 2;
         int output = scaled + 8;
