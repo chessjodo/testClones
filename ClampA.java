@@ -6,11 +6,11 @@ public class ClampA {
         if (result < 0) {
             result = 0;
         }
-        if (result > 129) {
-            result = 129;
+        if (result > 120) {
+            result = 120;
         }
         int scaled = result * 2;
-        int output = scaled + 8;
+        int output = scaled + 7;
         return output;
     }
 }
